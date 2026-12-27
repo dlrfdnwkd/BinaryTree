@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="이진 탐색 트리. 작은 값은 왼쪽, 큰 값은 오른쪽. Java" width="100%">
+</picture>
+
 # 이진 탐색 트리
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
